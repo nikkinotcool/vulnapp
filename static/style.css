@@ -1,0 +1,99 @@
+/* Global styles */
+body {
+    font-family: Arial, sans-serif;
+    background: #121212;  /* Dark background */
+    color: #e0e0e0;       /* Light gray text */
+    text-align: center;
+    padding: 50px;
+}
+
+/* Form container */
+form {
+    background: #1e1e1e;
+    padding: 30px;
+    border-radius: 12px;
+    display: inline-block;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.6);
+    transition: transform 0.2s ease-in-out;
+}
+form:hover {
+    transform: scale(1.02); /* slight hover zoom */
+}
+
+/* Input fields */
+input {
+    margin: 12px;
+    padding: 12px;
+    width: 220px;
+    border-radius: 8px;
+    border: none;
+    background: #2a2a2a;
+    color: #fff;
+    font-size: 14px;
+    outline: none;
+}
+input:focus {
+    border: 1px solid #007BFF;
+}
+
+/* Buttons */
+button {
+    margin-top: 15px;
+    padding: 12px 24px;
+    background: #ffffff;
+    color: #121212;
+    border: none;
+    border-radius: 25px; /* rounded buttons */
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+button:hover {
+    background: #007BFF;
+    color: #fff;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #00bcd4;
+    transition: color 0.2s ease;
+}
+a:hover {
+    color: #80deea;
+}
+
+/* Success/Failure message box */
+.msg {
+    background: #1e1e1e;
+    padding: 30px;
+    border-radius: 12px;
+    display: inline-block;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+    text-align: center;
+    margin-top: 100px;
+}
+
+/* Home page container */
+.container {
+    text-align: center;
+    margin-top: 120px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px;
+    border-radius: 25px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #00bcd4;
+    color: white;
+}

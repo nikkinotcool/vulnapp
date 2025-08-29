@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <form method="POST">
+        <h2>Signup Page</h2>
+        <input type="text" name="username" placeholder="Choose Username"><br>
+        <input type="password" name="password" placeholder="Choose Password"><br>
+        <button type="submit">Signup</button>
+        <p>Already have an account? <a href="/login">Login here</a></p>
+    </form>
+</body>
+</html>
